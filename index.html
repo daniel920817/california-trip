@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>加州 13 天：勇士 × Big Sur × 洛杉磯</title>
+<meta name="claude:search" content="一份 13 天的加州旅遊行程網頁：舊金山看 NBA 勇士對湖人、沿 Big Sur 海岸自駕到洛杉磯。每天有時間表、景點照片、出片點與小提醒，左下角的加州小地圖會隨捲動顯示目前所在位置。也有航班、住宿、預算與出發前清單。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;800;900&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fbf6ec,#0d1726);--card:light-dark(#ffffff,#15233a);--ink:light-dark(#14213a,#eef2f8);--mute:light-dark(#5b6579,#a7b3c7);--line:light-dark(#e6dfd0,#26385a);--blue:#1D428A;--gold:#FFC72C;--sea:light-dark(#0e7c86,#4fc3cc);--coral:#e5533d;--soft:light-dark(#eef3fb,#1b2c48)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Noto Sans TC",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,"Noto Sans TC",sans-serif;line-height:1.08;margin:0}
+h2{font-size:clamp(28px,4vw,40px);font-weight:900}
+img{display:block;max-width:100%}
+a{color:var(--sea)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 18px}
+.scroll{overflow-x:auto}
+html{scroll-padding-top:64px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{position:relative;min-height:min(78vh,720px);display:flex;align-items:flex-end;color:#fff;background:#0b1b33}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.9}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,18,38,.15) 30%,rgba(8,18,38,.88))}
+.hero .wrap{position:relative;z-index:1;padding-bottom:42px;width:100%}
+.hero h1{font-size:clamp(38px,6.4vw,72px);font-weight:900;letter-spacing:-.01em}
+.hero h1 b{color:var(--gold)}
+.hero p{font-size:clamp(16px,2vw,19px);max-width:44em;margin:14px 0 22px;opacity:.95}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{background:rgba(10,20,40,.55);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:8px 14px;font-size:14px}
+.chip b{color:var(--gold);margin-right:6px}
+</style>
+<header class="hero">
+<img src="img/ggb.jpg" alt="金門大橋">
+<div class="wrap">
+<h1>加州 13 天<br><b>勇士 vs 湖人</b> × Big Sur 自駕</h1>
+<p>2027/1/19 深夜從桃園出發，舊金山看球、沿 1 號公路開到洛杉磯，再開回舊金山搭機。2 人同行・星宇直飛・12 晚住宿。</p>
+<div class="chips">
+<span class="chip"><b>✈</b>JX12 1/20 00:05 → SFO 1/19 19:10</span>
+<span class="chip"><b>🏀</b>1/21 19:00 Chase Center</span>
+<span class="chip"><b>🚗</b>1/23–1/30 租車自駕</span>
+<span class="chip"><b>✈</b>JX11 1/31 23:10 → 桃園 2/2 05:15</span>
+</div>
+</div>
+</header>
+
+<style>
+nav.days{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+nav.days .scroll{display:flex;gap:2px;padding:8px 18px;scrollbar-width:none;max-width:1240px;margin:0 auto}
+nav.days a{flex:none;text-decoration:none;color:var(--mute);font-size:14px;padding:8px 12px;border-radius:999px;min-height:40px;display:flex;align-items:center}
+nav.days a.on{background:var(--blue);color:#fff;border-color:var(--blue)}
+</style>
+<nav class="days"><div class="scroll" id="nav"></div></nav>
+
+<style>
+.overview{padding:48px 0 18px}
+.route{display:flex;border-radius:14px;overflow:hidden;margin:20px 0 10px;font-size:14px;font-weight:700;color:#fff}
+.route div{padding:14px 12px;line-height:1.3}
+.route small{display:block;font-weight:400;opacity:.9}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px;margin-top:22px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}
+.card h3{font-size:19px;margin-bottom:8px}
+.card .big{font-family:Archivo;font-size:34px;font-weight:900;color:var(--blue)}
+:root[data-theme=dark] .card .big{color:var(--gold)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .card .big{color:var(--gold)}}
+.card ul{margin:6px 0 0;padding-left:20px}
+.note{color:var(--mute);font-size:13.5px}
+</style>
+<section class="overview wrap" id="top">
+<h2>路線一覽：舊金山 → 海岸自駕 → 洛杉磯</h2>
+<div class="route">
+<div style="flex:4;background:#1D428A">舊金山<small>1/19–1/22・4 晚</small></div>
+<div style="flex:1.4;background:#0e7c86">Big Sur<small>Cambria 1 晚</small></div>
+<div style="flex:6;background:#e5533d">洛杉磯<small>1/24–1/29・6 晚</small></div>
+<div style="flex:1.4;background:#1D428A">舊金山<small>1/30 1 晚</small></div>
+</div>
+<p class="note">長途路段（1/23、1/24、1/30）都安排白天開、天黑前抵達；1 月日落約 17:20。</p>
+<div class="grid3">
+<div class="card"><h3>✈ 星宇直飛</h3><div class="big">NT$25,531</div><p class="note">經濟艙來回・每人・含稅（Skyscanner 2026/12/15 查詢）</p>
+<ul><li>去程 JX12：1/20（三）00:05 桃園 → 1/19（二）19:10 SFO</li><li>回程 JX11：1/31（日）23:10 SFO → 2/2（二）05:15 桃園</li><li><b>1/19 晚上 21:00 前</b>到桃園機場</li></ul></div>
+<div class="card"><h3>🏀 勇士 vs 湖人</h3><div class="big">1/21 19:00</div><p class="note">Chase Center・台灣時間 1/22 11:00</p>
+<ul><li>上層座位約 US$90–165 起／張</li><li>Club 座位約 US$430 起</li><li>建議在 Ticketmaster 買官方或官方轉售票</li></ul></div>
+<div class="card"><h3>🌦 天氣（1 月平均）</h3><div class="big">8–14°C ／ 9–20°C</div><p class="note">舊金山 ／ 洛杉磯・歷年平均，非預報</p>
+<ul><li>舊金山多雨、海邊風大：防風防水外套＋薄羽絨</li><li>洛杉磯晴天多：白天長袖、早晚加外套</li></ul></div>
+</div>
+</section>
+
+<style>
+.day{padding:44px 0;border-top:1px solid var(--line);content-visibility:auto;contain-intrinsic-size:auto 1100px}
+.dh{display:flex;flex-wrap:wrap;align-items:baseline;gap:10px 14px;margin-bottom:16px}
+.dn{font-family:Archivo;font-weight:900;font-size:15px;background:var(--blue);color:#fff;border-radius:8px;padding:4px 10px}
+.day.game .dn{background:var(--gold);color:#14213a}
+.dd{color:var(--mute)}
+.dh h3{font-size:clamp(22px,3vw,30px);font-weight:900;width:100%;order:-1}
+.wx{font-size:13px;background:var(--soft);border-radius:999px;padding:3px 10px}
+.badge{background:var(--gold);color:#14213a;border-radius:999px;padding:3px 10px;font-size:13px;font-weight:700}
+.pics{margin-bottom:18px}
+.pics img{width:100%;aspect-ratio:21/9;max-height:380px;object-fit:cover;border-radius:14px;background:var(--soft)}
+.pics{margin:0 0 18px}.pics figcaption{font-size:13px;color:var(--mute);margin-top:6px}
+.cols{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:22px}
+@media(max-width:860px){.cols{grid-template-columns:minmax(0,1fr)}}
+.tl{list-style:none;margin:0;padding:0}
+.tl li{display:grid;grid-template-columns:78px minmax(0,1fr);gap:10px;padding:10px 0;border-bottom:1px dashed var(--line)}
+.tl .t{font-family:Archivo;font-weight:800;color:var(--sea)}
+.tl b{display:block}
+.tl span{color:var(--mute);font-size:14.5px}
+.box{border-radius:14px;padding:12px 16px;font-size:14.5px;margin-bottom:10px}
+.box summary{cursor:pointer;font-weight:700;list-style:none;min-height:28px;display:flex;align-items:center;justify-content:space-between}.box summary::after{content:'＋';color:var(--mute)}.box[open] summary::after{content:'－'}.box summary::-webkit-details-marker{display:none}.box[open] summary{margin-bottom:6px}
+.box h4{margin:0 0 6px;font-size:15px}
+.box ul{margin:0;padding-left:18px}
+.box li{margin:4px 0}
+.shots{background:var(--card);border:1px solid var(--line)}
+.tips{background:var(--card);border:1px solid var(--line)}
+</style>
+<main id="days"></main>
+
+<style>
+.sec{padding:48px 0;border-top:1px solid var(--line)}
+.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:12px;margin-top:20px}
+.gal figure{margin:0;position:relative;border-radius:14px;overflow:hidden}
+.gal img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.gal figcaption{position:absolute;inset:auto 0 0 0;padding:28px 12px 10px;color:#fff;font-size:13px;background:linear-gradient(transparent,rgba(0,0,0,.75))}
+.gal figcaption b{display:block;font-size:15px}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th{text-align:left;background:var(--blue);color:#fff;padding:10px}
+td{padding:10px;border-bottom:1px solid var(--line);vertical-align:top}
+tr.pick td{background:color-mix(in srgb,var(--gold) 14%,transparent)}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
+.hp{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:12px;margin:18px 0}
+.hp figure{margin:0}.hp img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:12px}.hp figcaption{font-size:13px;color:var(--mute);margin-top:4px}
+.check li{list-style:none;margin-left:-18px}
+.check label{display:flex;gap:10px;align-items:flex-start;padding:6px 0;cursor:pointer}
+.check input{width:20px;height:20px;margin-top:3px;accent-color:var(--blue)}
+footer{padding:40px 0 140px;color:var(--mute);font-size:12.5px}
+</style>
+<section class="sec wrap" id="shots">
+<h2>📸 出片地點總整理</h2>
+<p class="note">照片取自 Wikimedia Commons（授權見頁尾）。另有 Point Lobos China Cove、藝術宮、16th Avenue 馬賽克階梯、Stanford Memorial Church、Google 園區藝術裝置、Moonstone Beach 木棧道、Santa Barbara 法院鐘樓、Venice Canals、Walt Disney Concert Hall、The Last Bookstore、Paul Smith 粉紅牆，地點與拍法寫在每天行程裡。</p>
+<div class="gal" id="gal"></div>
+<div class="box tips" style="margin-top:18px"><h4>拍照小技巧</h4><ul>
+<li>1 月日落約 17:20–17:25，黃金時段是日落前 1 小時；舊金山早上常起霧，霧散後再拍大橋</li>
+<li>熱門點（粉紅牆、書店、九曲花街）早上人少；帶手機三腳架＋藍牙遙控器拍雙人合照</li>
+<li>海邊風大，帶小毛巾擦鏡頭；車內不要留相機和包包</li></ul></div>
+</section>
+
+<section class="sec wrap" id="hotels">
+<h2>住宿：便宜、而且避開治安較差的區域</h2>
+<div class="hp">
+<figure><img src="img/chinatown.jpg" alt=""><figcaption>舊金山 Grant Plaza Hotel 就在這座牌樓旁，走路 6 分鐘到 Union Square</figcaption></figure>
+<figure><img src="img/cambria.jpg" alt=""><figcaption>Cambria 海邊小鎮（Creekside Inn）</figcaption></figure>
+<figure><img src="img/burbank.jpg" alt=""><figcaption>洛杉磯 Burbank（Portofino Hotel）：安靜、免費停車</figcaption></figure>
+</div>
+<div class="scroll"><table class="stack">
+<thead><tr><th>日期</th><th>飯店</th><th>特色</th><th>每晚（含稅）</th><th>比價</th></tr></thead>
+<tbody>
+<tr class="pick"><td>1/19–1/23、1/30</td><td><b>Grant Plaza Hotel</b><br>465 Grant Ave, SF</td><td>2 星、房間約 14 m² 偏小、交通方便</td><td>約 NT$2,850–3,200</td><td>易遊網 2,847／Amimir 2,883／Booking 2,958／Agoda 3,107／Trip.com 3,196</td></tr>
+<tr><td>（備選）</td><td>Royal Pacific Motor Inn<br>661 Broadway, SF</td><td>免費停車、房間較大，臨街晚上可能較吵</td><td>約 NT$3,940–4,250</td><td>Agoda 3,938／Expedia 4,079／Booking 4,251</td></tr>
+<tr class="pick"><td>1/23</td><td><b>Creekside Inn</b><br>Cambria</td><td>評分 8.7</td><td>約 NT$4,300</td><td>僅查 Booking</td></tr>
+<tr class="pick"><td>1/24–1/30</td><td><b>Portofino Hotel Burbank</b></td><td>評分 8.5、免費停車；到環球影城約 10 分鐘</td><td>約 NT$4,650</td><td>僅查 Booking</td></tr>
+<tr><td>（備選）</td><td>Ramada Burbank</td><td>免費停車、游泳池，評分 8.4</td><td>約 NT$4,810</td><td>Booking</td></tr>
+</tbody></table></div>
+<p class="note">價格為 2026/12/15 在 Booking.com 與 Google 飯店比價查到的每晚含稅價（2 人 1 房），會變動；請選可免費取消的房型。</p>
+<div class="box tips"><h4>🛡 刻意避開的區域</h4><ul>
+<li>舊金山：Tenderloin、SoMa 的 6th St 一帶、Mission 區 16th St BART 站周邊晚上</li>
+<li>洛杉磯：Western Ave／東好萊塢、市中心 Skid Row；Hollywood Blvd 晚上不往 Vine St 以東走</li>
+<li>天黑後開車或叫車移動；車上不留任何物品</li></ul></div>
+</section>
+
+<section class="sec wrap" id="budget">
+<h2>預算（2 人・1 間房）</h2>
+<div class="scroll"><table class="stack"><thead><tr><th>項目</th><th>估算（新台幣）</th><th>說明</th></tr></thead><tbody>
+<tr><td>星宇機票</td><td>約 51,000</td><td>每人 25,531</td></tr>
+<tr><td>住宿 12 晚</td><td>約 46,500–49,300</td><td>舊金山 5 晚、Cambria 1 晚、Burbank 6 晚</td></tr>
+<tr><td>租車 7 天</td><td>約 8,500–13,600</td><td>SFO 取還基本價；全險、油錢另計</td></tr>
+<tr><td>勇士 vs 湖人</td><td>約 US$180–330（2 張）</td><td>上層座位，轉售網站另加手續費</td></tr>
+</tbody></table></div>
+</section>
+
+<section class="sec wrap" id="check">
+<h2>出發前清單</h2>
+<div class="grid3">
+<div class="card"><h3>要訂的</h3><ul class="check" id="c1"></ul></div>
+<div class="card"><h3>要帶的</h3><ul class="check" id="c2"></ul></div>
+</div>
+<p class="note">勾選只記在你這台裝置的瀏覽器裡。</p>
+</section>
+
+<footer class="wrap" id="credits"></footer>
+
+<style>
+#mini{position:fixed;left:14px;bottom:14px;z-index:30;width:150px;background:var(--card);border:1px solid var(--line);border-radius:16px;box-shadow:0 2px 8px rgba(0,0,0,.12);padding:10px 10px 8px;font-size:12.5px}
+#mini svg{width:100%;height:auto;display:block}
+#mini .lab{font-weight:700;line-height:1.3;padding-right:30px}
+#mini .lab small{display:block;color:var(--mute);font-weight:400}
+#mini button{position:absolute;top:6px;right:6px;width:28px;height:28px;border-radius:50%;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+#mini.min{width:auto;padding:8px 40px 8px 12px}#mini.min svg{display:none}
+@media(max-width:600px){#mini{width:96px;left:8px;bottom:8px;padding:5px 5px 3px;font-size:10px;opacity:.96}#mini .lab{padding-right:22px;font-size:10px}#mini .lab small{display:none}#mini button{width:22px;height:22px;top:3px;right:3px;font-size:11px}}
+.state{fill:color-mix(in srgb,var(--sea) 14%,var(--card));stroke:var(--sea);stroke-width:1.2}
+.rt{fill:none;stroke:var(--mute);stroke-width:1.4;stroke-dasharray:3 3}
+.rt.on{stroke:var(--coral);stroke-dasharray:none;stroke-width:2.4}
+.pt{fill:var(--card);stroke:var(--blue);stroke-width:1.5}
+.ptl{font-size:9px;fill:var(--mute);font-family:"Noto Sans TC"}
+.me{fill:var(--coral);stroke:#fff;stroke-width:2}
+.pulse{display:none}.ptl{display:none}
+</style>
+<aside id="mini" aria-label="目前位置小地圖">
+<button id="mt" aria-label="收合地圖">–</button>
+<div class="lab" id="ml">舊金山<small>行程總覽</small></div>
+<svg id="ms" viewBox="0 0 200 230" role="img" aria-label="加州地圖"></svg>
+</aside>
+
+<script>
+{
+const DAYS = [{"n": 1, "date": "1/19（二）", "title": "✈ 出發｜抵達舊金山", "badge": null, "wx": "🌦 舊金山 8–14°C", "photos": [["chinatown", "飯店旁：唐人街牌樓（Grant Ave & Bush St）"], ["union", "走路 6 分鐘到 Union Square"]], "rows": [["晚上", "桃園機場 T2 報到", "搭 1/20 00:05 星宇 JX12，建議 21:00 前到機場"], ["19:10", "抵達 SFO（當地 1/19）", "入境後跟著 BART 指標走；也可叫 Uber／Lyft（約 30 分鐘）"], ["20:30", "入住 Grant Plaza Hotel", "465 Grant Ave（唐人街牌樓旁）；BART 坐到 Montgomery St 站，走路約 9 分鐘"], ["21:00", "Union Square 一帶美式餐廳簡單吃", "走路約 6 分鐘；漢堡、美式 diner，吃完早點睡"]], "tips": ["手機先裝好 Uber／Lyft、Google Maps，並把 Clipper 卡加入手機錢包", "到飯店後先把隔天惡魔島電子票存好"], "cls": "", "shots": []}, {"n": 2, "date": "1/20（三）", "title": "舊金山經典：惡魔島＋漁人碼頭＋叮噹車", "badge": null, "wx": "🌦 舊金山 8–14°C", "photos": [["alcatraz", "惡魔島 Alcatraz"], ["cable", "叮噹車 Powell-Hyde 線"]], "rows": [["08:00", "渡輪大廈 Ferry Building 早餐", "1 Ferry Building；室內市集，咖啡、麵包、生蠔"], ["09:00", "沿 Embarcadero 散步到 Pier 33", "約 20 分鐘"], ["09:30", "搭船登惡魔島（Alcatraz Day Tour）", "船程約 15 分鐘＋島上監獄語音導覽，共約 2.5–3 小時"], ["12:30", "39 號碼頭 Pier 39", "看海獅、逛碼頭；午餐吃巧達湯麵包碗"], ["14:30", "Hyde & Beach 站搭叮噹車", "Powell-Hyde 線往上坡，坐在外側看海景"], ["15:00", "九曲花街 Lombard Street", "在 Hyde St & Lombard St 下車，從上往下走"], ["16:00", "續搭叮噹車到 Powell & Market", "終點就在 Union Square，逛街"], ["18:30", "House of Prime Rib 經典牛排館", "1906 Van Ness Ave；1949 年開業，桌邊切肋眼牛排；叫車約 10 分鐘，務必提前上網訂位"]], "tips": ["惡魔島門票：成人約 US$48（官方 Alcatraz City Cruises），常提前售完，最好現在就訂", "叮噹車單程 2027/1/4 起漲為 US$12；可直接用信用卡感應或 Clipper", "島上和船上風很大，帶防風外套"], "cls": "", "shots": [["叮噹車＋惡魔島同框", "在 Hyde St 與 Chestnut St 附近的坡道，等叮噹車爬坡時往北拍，背景是海灣和惡魔島；坐車時站外側踏板拍動態照"], ["九曲花街俯拍", "站在最上方 Hyde St 路口往下拍，車子轉彎時按快門；下午光線最好"], ["惡魔島回望舊金山", "回程船上坐右側（面向市區），拍城市天際線"]]}, {"n": 3, "date": "1/21（四）", "title": "金門大橋騎單車 ＋ 🏀 勇士 vs 湖人", "badge": null, "wx": "🌦 舊金山 8–14°C", "photos": [["ggb", "金門大橋"], ["chase", "Chase Center"]], "rows": [["08:30", "漁人碼頭租單車", "多家租車店，含頭盔與地圖"], ["09:00", "騎往金門大橋", "沿海邊自行車道，途經藝術宮 Palace of Fine Arts、Crissy Field"], ["10:00", "騎過金門大橋", "橋北 Vista Point 拍照"], ["11:00", "下坡騎到 Sausalito 小鎮", "海灣小鎮；海景餐廳吃海鮮或漢堡，逛藝廊"], ["13:30", "搭渡輪回 Ferry Building", "單車可上船，船程約 30 分鐘；看海灣與市區天際線"], ["14:30", "還車、回飯店休息", "換上球衣，養足精神"], ["17:00", "前往 Chase Center", "Muni T 線到 UCSF/Chase Center 站，或叫車約 15 分鐘"], ["17:30", "入場、逛球隊商店", "提早到可以看球員熱身投籃"], ["19:00", "勇士 vs 湖人 開打", "比賽約 2.5 小時"], ["21:30", "叫車回飯店", "散場人多，可先在館內稍等再叫車"]], "tips": ["球票存在手機錢包（無紙化），手機充飽電", "Chase Center 有包包尺寸限制，盡量只帶小包", "騎單車過橋風很大，戴手套、穿防風外套"], "cls": "game compact", "shots": [["藝術宮 Palace of Fine Arts", "騎車路線會經過；拍水池倒影＋圓頂，人少的早上最好"], ["Crissy Field 草地＋金門大橋", "騎車途中停，大橋全景、人物可放前景"], ["Vista Point 橋頭", "過橋後北端觀景台，拍橋塔與市區；體力夠可往上騎到 Battery Spencer（陡坡），那是金門大橋最經典的高角度"], ["Chase Center 夜景", "散場後館外燈光，穿球衣合照"]]}, {"n": 4, "date": "1/22（五）", "title": "矽谷科技巡禮：史丹佛 ＋ Apple ＋ Google ＋ 電腦歷史博物館", "badge": null, "wx": "🌦 灣區 8–15°C", "photos": [], "rows": [["08:00", "叫車到 Caltrain 4th & King 站", "從飯店約 10 分鐘；Caltrain 可用信用卡感應或 Clipper 卡"], ["08:30", "搭 Caltrain 往 Palo Alto", "約 1 小時，選有停站的班次"], ["09:45", "史丹佛大學 Stanford", "Main Quad 拱廊、Memorial Church 金色馬賽克、Rodin 雕塑花園（戶外免費）"], ["11:45", "Palo Alto University Ave 午餐", "大學城主街，美式早午餐、漢堡"], ["13:00", "Apple Park Visitor Center", "叫車約 20 分鐘；10600 N Tantau Ave；Apple 周邊商品、咖啡、看蘋果總部"], ["14:15", "Google Visitor Experience", "叫車約 20 分鐘（Mountain View）；Google Store、藝術裝置、咖啡"], ["15:00", "電腦歷史博物館 Computer History Museum", "1401 N Shoreline Blvd；從算盤到 iPhone，週三～週日 10:00–17:00"], ["17:00", "叫車回舊金山", "約 50–60 分鐘，或搭 Caltrain"], ["19:00", "舊金山晚餐", "Union Square 一帶"]], "tips": ["Hoover Tower 觀景台 2027/1/25 前整修關閉，1/22 只能在外面拍", "電腦歷史博物館週一、週二休館，1/22（五）有開；門票在官網購買", "Google Visitor Experience 開放時間請出發前查官網", "矽谷景點分散，景點之間用 Uber／Lyft 最方便"], "cls": "", "shots": [["Stanford Main Quad＋Memorial Church", "站在 Main Quad 正中央拍教堂金色馬賽克立面，拱廊做前景"], ["Apple Park Visitor Center", "玻璃建築外觀；屋頂露台可看蘋果環形總部（開放與否以現場為準）"], ["Google 園區藝術裝置", "Visitor Experience 外的彩色「Halo」泡泡穹頂，很好拍人像"], ["電腦歷史博物館", "早期大型主機、Apple I 等經典展品"]]}, {"n": 5, "date": "1/23（六）", "title": "🚗 自駕 Day 1：17-Mile Drive → Carmel → Point Lobos → Big Sur", "badge": null, "wx": "🌦 沿海公路・出發前查路況", "photos": [["bixby", "Big Sur：Bixby Creek Bridge"], ["seventeen", "17-Mile Drive 海岸"]], "rows": [["07:00", "叫車到 SFO 租車中心取車", "搭機場 AirTrain 藍線到租車中心"], ["07:30", "出發往 Monterey", "走 US-101 南下，約 2 小時"], ["09:30", "17-Mile Drive", "從 Pacific Grove Gate 進、Carmel Gate 出；沿途海岸、Lone Cypress 孤柏、高爾夫球場"], ["10:45", "Carmel-by-the-Sea", "童話風小鎮與白沙海灘，散步後提早吃午餐"], ["12:00", "Point Lobos 州立自然保護區", "Carmel 往南約 5 分鐘；Cypress Grove Trail → Sea Lion Point → China Cove，約 2 小時"], ["14:00", "出發走 Big Sur 1 號公路", "全段沿海懸崖公路"], ["14:25", "Bixby Creek Bridge", "北側路邊停車區拍照 15 分鐘"], ["14:45", "沿途觀景點停留", "選 1–2 個停車點；McWay 瀑布觀景台整修關閉中"], ["17:00", "天黑前抵達 Cambria，入住 Creekside Inn", ""], ["17:15", "Moonstone Beach 木棧道看夕陽", "開車 5 分鐘；之後在 Cambria 小鎮晚餐，晚上不再開車"]], "tips": ["Point Lobos 入場 US$10／車，早上 8:00 開門，冬季約 17:00 關閉；園內停車位少，滿了就停 1 號公路路肩走進去", "17-Mile Drive 入場費 US$12.25／車；在 Pebble Beach 餐廳消費滿 US$35 可退", "Point Lobos 步道走到海邊懸崖時注意安全，不要越過圍欄", "出發前一天查 Caltrans QuickMap，1 號公路若封路改走 101"], "cls": "drive compact", "shots": [["Lone Cypress 孤柏", "17-Mile Drive 必停，懸崖上的百年柏樹"], ["Point Lobos China Cove", "從步道往下拍翡翠色海灣＋白沙；Sea Lion Point 用手機長焦拍海獅"], ["Point Lobos 柏樹林", "Cypress Grove Trail 的扭曲柏樹＋海，像畫一樣"], ["Bixby Creek Bridge", "北側路邊停車區，下午順光，橋＋海岸線一次入鏡"], ["Moonstone Beach 木棧道夕陽", "抵達 Cambria 後直接去，日落約 17:25"]]}, {"n": 6, "date": "1/24（日）", "title": "🚗 自駕 Day 2：象海豹 → Santa Barbara → 馬里布 → 洛杉磯", "badge": null, "wx": "🌦 沿海公路・出發前查路況", "photos": [["seals", "Piedras Blancas 野生象海豹"], ["sbmission", "Santa Barbara 老教堂"], ["malibu", "馬里布海灘"]], "rows": [["08:00", "Cambria 早餐、退房", "Moonstone Beach 海邊步道散步"], ["08:45", "Piedras Blancas 象海豹觀景點", "往北約 20 分鐘，免費；1 月是繁殖季，數量多"], ["09:30", "南下 Santa Barbara", "約 2.5 小時"], ["12:00", "Santa Barbara：老教堂 Mission Santa Barbara", "西班牙殖民風格建築"], ["12:45", "Santa Barbara 法院鐘樓", "免費登頂，360 度俯瞰紅屋頂與海"], ["13:30", "State Street 午餐、Stearns Wharf 碼頭", "海邊小城，適合散步"], ["14:30", "沿 PCH 經馬里布", "海岸公路兜風，海灘停一下"], ["16:30", "天黑前抵達 Burbank 飯店", "Portofino Hotel Burbank，免費停車"]], "tips": ["Piedras Blancas 只能在觀景步道看，不要靠近或餵食", "今天車程約 5 小時，駕駛輪流開"], "cls": "drive", "shots": [["象海豹特寫", "用手機長焦（3–5 倍）拍，不要靠近"], ["Santa Barbara 法院鐘樓", "免費登上觀景台，俯瞰紅屋頂＋海；週末 10:00–17:00 開放，最後入場 16:45"], ["馬里布海灘", "PCH 沿途找海灘停車，逆光拍人像剪影"]]}, {"n": 7, "date": "1/25（一）", "title": "好萊塢星光大道 ＋ 好萊塢標誌", "badge": null, "wx": "☀️ 洛杉磯 9–20°C", "photos": [["walk", "星光大道 Walk of Fame"], ["sign", "好萊塢標誌"]], "rows": [["09:30", "從 Burbank 開車到好萊塢", "約 20 分鐘；停 Ovation Hollywood 購物中心停車場"], ["10:00", "星光大道、TCL 中國戲院、杜比劇院", "找明星手印與星星"], ["12:30", "In-N-Out 漢堡午餐", "加州必吃連鎖漢堡，好萊塢一帶就有分店"], ["14:00", "Lake Hollywood Park", "近距離拍好萊塢標誌的最佳草地"], ["16:30", "Mulholland Drive 觀景點", "開上山看好萊塢與市區景色、日落"], ["18:00", "回 Burbank 晚餐", "Burbank 餐廳多、停車方便"]], "tips": ["格里菲斯天文台週一休館，所以改到明天（週二）晚上", "星光大道上扮裝人物拍照會要小費，不想付就別合照", "Hollywood Blvd 天黑後不要往 Vine St 以東步行"], "cls": "", "shots": [["好萊塢標誌", "Lake Hollywood Park 草地是最近又最正的角度；上午順光"], ["星光大道星星", "蹲低用超廣角拍自己的腳＋喜歡的明星星星"]]}, {"n": 8, "date": "1/26（二）", "title": "蓋蒂中心 ＋ 比佛利山莊 ＋ 格里菲斯天文台夜景", "badge": null, "wx": "☀️ 洛杉磯 9–20°C", "photos": [["getty", "蓋蒂中心眺望洛杉磯"], ["rodeo", "比佛利山莊 Rodeo Drive"], ["griffith", "格里菲斯天文台"]], "rows": [["09:30", "開車到蓋蒂中心", "約 30–40 分鐘"], ["10:00", "蓋蒂中心 Getty Center", "免費入場（須預約時段）；搭電車上山，看藝術品、花園與城市景觀"], ["13:00", "比佛利山莊 Rodeo Drive", "精品街、Beverly Hills 字樣、棕櫚樹大道；午餐 🎮 GTA5「Rockford Hills」"], ["15:30", "開往格里菲斯天文台", "約 40 分鐘"], ["16:30", "格里菲斯天文台", "免費入場；日落約 17:25，看洛杉磯夜景與好萊塢標誌 🎮 GTA5「Galileo 天文台」"], ["19:00", "回 Burbank", "約 20 分鐘"]], "tips": ["蓋蒂中心停車 US$25／車（15:00 後 US$15），週一休館，2027/3/15 起閉館整修，1 月仍開放", "天文台週二～週五 12:00–22:00 開放；停車場常滿，提早到或停山下步行"], "cls": "", "shots": [["Beverly Hills 字樣＋棕櫚樹大道", "Beverly Gardens Park 的 Beverly Hills 字樣、附近 N Canon Dr 兩排高聳棕櫚樹（站人行道拍，不要站馬路）"], ["蓋蒂中心 Central Garden", "白色建築＋花園＋遠眺洛杉磯"], ["格里菲斯天文台日落", "日落前 30 分鐘到，拍天文台圓頂＋市區天際線＋好萊塢標誌，天黑後拍夜景"]]}, {"n": 9, "date": "1/27（三）", "title": "聖塔莫尼卡碼頭 ＋ 威尼斯海灘", "badge": null, "wx": "☀️ 海邊 9–18°C", "photos": [["smpier", "聖塔莫尼卡碼頭"], ["venice", "威尼斯海灘步道"]], "rows": [["09:00", "開車到聖塔莫尼卡", "約 45–60 分鐘，停碼頭旁公有停車場"], ["10:00", "聖塔莫尼卡碼頭", "Route 66 終點牌、摩天輪 🎮 GTA5「Del Perro Pier」"], ["11:30", "租單車沿海邊步道騎到威尼斯海灘", "約 20 分鐘 🎮「Vespucci Beach」"], ["12:30", "威尼斯海灘午餐、Muscle Beach", "街頭藝人、滑板公園"], ["14:00", "Venice Canals 運河 ＋ Abbot Kinney Blvd", "運河小橋散步拍照，再逛特色小店"], ["16:30", "回碼頭看夕陽", "日落約 17:25"], ["17:45", "開回 Burbank", "約 1 小時；不想天黑開車可 16:30 先離開"]], "tips": ["海邊風大，帶外套", "車內不要留任何物品"], "cls": "", "shots": [["聖塔莫尼卡碼頭夕陽", "站在碼頭下方沙灘往碼頭拍，摩天輪剪影"], ["Venice Canals 運河小橋", "威尼斯海灘旁的運河住宅區，白色小橋＋水面倒影，很好拍又安靜"], ["Muscle Beach／滑板公園", "用連拍抓滑板跳躍"]]}, {"n": 10, "date": "1/28（四）", "title": "洛杉磯市中心出片日 ＋ GTA5 場景（只排白天）", "badge": null, "wx": "☀️ 洛杉磯 9–20°C", "photos": [["dtla", "洛杉磯市中心天際線"], ["sixth", "第六街高架橋"], ["gcm", "Grand Central Market"]], "rows": [["09:30", "開車到市中心", "約 25 分鐘；停 Grand Ave 一帶公有停車場"], ["10:00", "Walt Disney Concert Hall", "不鏽鋼曲面外牆，外觀免費拍；🎮 GTA5 市中心天際線"], ["11:00", "The Last Bookstore", "453 S Spring St，11:00 開門；銀行改建的書店、書本隧道"], ["12:00", "Grand Central Market 午餐", "百年市場，各國小吃"], ["13:15", "第六街高架橋 & 洛杉磯河", "開車約 10 分鐘；🎮 GTA 飛車經典水泥河道"], ["14:00", "Arts District 壁畫與咖啡", "街頭壁畫一路拍"], ["15:30", "Paul Smith 粉紅牆", "8221 Melrose Ave；之後逛 Melrose Ave"], ["17:00", "The Grove ＆ Original Farmers Market", "購物、晚餐"], ["19:00", "回 Burbank", "約 25 分鐘"]], "tips": ["市中心 Skid Row 一帶不要靠近；天黑前離開市中心", "在第六街高架橋只在人行道拍照，不要下到河道", "Paul Smith 粉紅牆是店家外牆，拍照不要擋住入口"], "cls": "", "shots": [["Walt Disney Concert Hall", "不鏽鋼曲面外牆，從 Grand Ave 對面拍全景，貼近拍抽象線條"], ["The Last Bookstore 書本隧道", "11:00 開門，二樓的書本拱門最出片，人少時去"], ["第六街高架橋", "從 Arts District 端的人行道拍拱橋＋天際線"], ["Paul Smith 粉紅牆", "8221 Melrose Ave，洛杉磯最有名的打卡牆；早上人少、光線柔"]]}, {"n": 11, "date": "1/29（五）", "title": "好萊塢環球影城一整天", "badge": null, "wx": "☀️ 洛杉磯 9–20°C", "photos": [["ush", "好萊塢環球影城"], ["burbank", "Burbank 住宿周邊"]], "rows": [["08:30", "從 Burbank 開車到環球影城", "約 10 分鐘"], ["開園", "先衝熱門設施", "超級任天堂世界、哈利波特魔法世界"], ["中午", "園內午餐", ""], ["下午", "Studio Tour 片場遊覽車", "看真實拍片場景"], ["傍晚", "Universal CityWalk", "逛街、晚餐"], ["20:00", "回 Burbank、整理行李", "明天長途開車"]], "tips": ["門票：線上 1 日票約 US$109 起，依日期浮動，停車另付", "想少排隊可買 Universal Express", "開園時間依日期不同，出發前查官網"], "cls": "", "shots": [["環球影城大門地球", "一進園先拍，人還不多"], ["霍格華茲城堡", "傍晚亮燈時最美"]]}, {"n": 12, "date": "1/30（六）", "title": "🚗 開回舊金山（5 號州際公路）", "badge": null, "wx": "🌦 舊金山 8–14°C", "photos": [["sutro", "Lands End／Sutro Baths 夕陽"]], "rows": [["08:00", "Burbank 退房出發", "走 I-5 北上"], ["10:30", "Kettleman City 或 Harris Ranch 休息", "加油、午餐"], ["15:00", "抵達 SFO 還車", "天黑前到；還車前先加滿油"], ["16:00", "叫車回 Grant Plaza 放行李", ""], ["16:45", "Lands End 海岸步道看夕陽", "叫車約 25 分鐘；Sutro Baths 遺跡、迷宮 Labyrinth，日落約 17:25"], ["18:30", "漁人碼頭海鮮大餐", "珍寶蟹 Dungeness crab（依官方開放捕撈而定）、酸麵包、巧達湯；叫車約 20 分鐘"]], "tips": ["I-5 很長很直，每 2 小時休息一次", "還車時拍照留存油表與車況"], "cls": "drive", "shots": [["Lands End 迷宮＋Sutro Baths 夕陽", "海邊遺跡剪影、步道遠眺金門大橋；天黑後步道很暗，日落後就離開"]]}, {"n": 13, "date": "1/31（日）", "title": "舊金山最後一天：雙子峰 ＋ 彩繪仕女屋 ✈ 回程", "badge": null, "wx": "🌦 舊金山 8–14°C", "photos": [["painted", "Alamo Square 彩繪仕女屋"], ["twinpeaks", "雙子峰俯瞰舊金山"], ["ferry", "渡輪大廈"]], "rows": [["09:00", "退房、寄放行李", "飯店櫃檯可寄放"], ["09:30", "雙子峰 Twin Peaks", "叫車約 20 分鐘，俯瞰整個舊金山"], ["10:15", "16th Avenue 馬賽克階梯", "叫車約 10 分鐘；彩色馬賽克拼貼階梯"], ["11:00", "Haight-Ashbury 嬉皮街區", "古著店、唱片行、彩繪外牆"], ["11:45", "Alamo Square 彩繪仕女屋", "走路約 15 分鐘或叫車；草坡上拍房子＋市區天際線"], ["12:45", "渡輪大廈 Ferry Building 午餐", "買伴手禮（巧克力、咖啡豆）"], ["14:30", "Union Square 購物", "補買勇士周邊"], ["18:00", "回飯店拿行李", "叫車到 SFO（約 30 分鐘）"], ["20:00", "抵達 SFO 國際線航廈", "23:10 搭星宇 JX11"], ["2/2 05:15", "抵達桃園", ""]], "tips": ["美國出境不用填表，但要提早 3 小時到", "液體（伴手禮醬料等）放託運行李"], "cls": "", "shots": [["雙子峰俯瞰全市", "早上空氣最清透；起霧就晚點再去"], ["16th Avenue 馬賽克階梯", "從階梯底部往上拍整面彩色馬賽克"], ["彩繪仕女屋", "坐在 Alamo Square 草坡上拍；中午前後光線平均"], ["渡輪大廈鐘樓", "從 Embarcadero 對面拍鐘樓＋海灣大橋"]]}];
+const CREDITS = {"alcatraz": "Chris6d, CC BY-SA 4.0", "aquarium": "Rhinopias, CC BY-SA 4.0", "bixby": "Diliff, CC BY-SA 3.0", "burbank": "Junkyardsparkle, CC0", "cable": "Pi.1415926535, CC BY-SA 4.0", "cambria": "Tatianafri, CC BY-SA 4.0", "chase": "dtstuff9, CC BY 2.0", "chinatown": "BrokenSphere, CC BY-SA 4.0", "dtla": "Levi Clancy, CC BY-SA 4.0", "ferry": "Daniel Lu (dllu), CC BY-SA 4.0", "gcm": "Alossix, CC BY 3.0", "getty": "Ken Lund, CC BY-SA 2.0", "ggb": "Frank Schulenburg, CC BY-SA 4.0", "griffith": "Matthew Field, CC BY 2.5", "lombard": "Christopher Michel, CC BY-SA 4.0", "malibu": "Graham, CC BY 2.0", "muir": "Matthew Dillon, CC BY 2.0", "painted": "King of Hearts, CC BY-SA 3.0", "rodeo": "jjron, GFDL 1.2", "sbmission": "Hayden Soloviev, CC BY 4.0", "seals": "Tuxyso, CC BY-SA 3.0", "seventeen": "Tuxyso, CC BY-SA 3.0", "sign": "Gnaphron, CC BY-SA 2.0", "sixth": "Spaghettifier, CC BY-SA 4.0", "smpier": "web4camguy, CC BY-SA 2.0", "sutro": "Gregory Varnum, CC BY-SA 4.0", "twinpeaks": "Tuxyso, CC BY-SA 3.0", "union": "Lordsamp, CC BY-SA 4.0", "ush": "CrispyCream27, CC BY-SA 4.0", "venice": "Steven Lek, CC BY-SA 4.0", "walk": "Fabio Achilli, CC BY 2.0"};
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const html = s => String(s); // trusted itinerary text written for this page
+
+// places [lon, lat]
+const P = {SF:[-122.42,37.77],MON:[-121.89,36.6],BIX:[-121.9,36.37],CAM:[-121.08,35.56],PB:[-121.28,35.66],SB:[-119.7,34.42],MAL:[-118.8,34.03],BUR:[-118.31,34.18],HOL:[-118.33,34.1],SM:[-118.5,34.01],DT:[-118.25,34.05],GET:[-118.47,34.08],I5a:[-118.8,34.95],I5b:[-119.65,35.6],I5c:[-120.6,36.55],I5d:[-121.3,37.4],PA:[-122.17,37.43],CUP:[-122.01,37.33],MV:[-122.08,37.42]};
+const LOC = {1:{n:'舊金山',p:['SF']},2:{n:'舊金山',p:['SF']},3:{n:'舊金山・Chase Center',p:['SF']},4:{n:'舊金山 → 矽谷 → 舊金山',p:['SF','PA','CUP','MV','SF']},
+5:{n:'舊金山 → Monterey → Big Sur → Cambria',p:['SF','MON','BIX','CAM']},6:{n:'Cambria → Santa Barbara → 洛杉磯',p:['CAM','PB','CAM','SB','MAL','BUR']},
+7:{n:'洛杉磯・好萊塢',p:['BUR','HOL']},8:{n:'洛杉磯・蓋蒂中心／比佛利山莊',p:['BUR','GET','HOL']},9:{n:'洛杉磯・聖塔莫尼卡',p:['BUR','SM']},10:{n:'洛杉磯・市中心',p:['BUR','DT']},
+11:{n:'洛杉磯・環球影城',p:['BUR']},12:{n:'洛杉磯 → I-5 → 舊金山',p:['BUR','I5a','I5b','I5c','I5d','SF']},13:{n:'舊金山 ✈ 回台灣',p:['SF']}};
+
+// days
+document.getElementById('days').innerHTML = DAYS.map(d => {
+  const badge = d.n===3 ? '<span class="badge">19:00 開打</span>' : '';
+  return `<section class="day ${d.cls.includes('game')?'game':''}" id="d${d.n}" data-n="${d.n}"><div class="wrap">
+  <div class="dh"><span class="dn">Day ${d.n}</span><span class="dd">${esc(d.date)}</span><span class="wx">${esc(d.wx)}</span>${badge}<h3>${esc(d.title)}</h3></div>
+  ${d.photos.length?`<figure class="pics"><img loading="lazy" decoding="async" width="1019" height="437" src="img/${d.photos[0][0]}.jpg" alt="${esc(d.photos[0][1])}"><figcaption>${esc(d.photos.map(p=>p[1]).join('・'))}</figcaption></figure>`:''}
+  <div class="cols"><ol class="tl">${d.rows.map(([t,a,b]) => `<li><span class="t">${esc(t)}</span><div><b>${esc(a)}</b>${b?`<span>${esc(b)}</span>`:''}</div></li>`).join('')}</ol>
+  <div>${d.shots.length?`<details class="box shots"><summary>📸 出片點（${d.shots.length}）</summary><ul>${d.shots.map(([a,b])=>`<li><b>${esc(a)}</b>｜${esc(b)}</li>`).join('')}</ul></details>`:''}
+  <details class="box tips"><summary>小提醒（${d.tips.length}）</summary><ul>${d.tips.map(t=>`<li>${esc(t)}</li>`).join('')}</ul></details></div></div></div></section>`;
+}).join('');
+
+document.getElementById('nav').innerHTML = '<a href="#top">總覽</a>' + DAYS.map(d => `<a href="#d${d.n}" data-n="${d.n}">D${d.n} ${esc(d.date.replace(/（.）/,''))}</a>`).join('') + '<a href="#shots">出片</a><a href="#hotels">住宿</a><a href="#budget">預算</a><a href="#check">清單</a>';
+
+const G=[['ggb','金門大橋','Day 3｜Vista Point／Battery Spencer'],['painted','彩繪仕女屋','Day 13｜中午 Alamo Square'],['lombard','九曲花街','Day 2｜Hyde St 坡頂'],['sutro','Lands End 夕陽','Day 12｜日落 17:25'],['bixby','Bixby Creek Bridge','Day 5｜北側停車區'],['seventeen','17-Mile Drive','Day 5｜Lone Cypress'],['griffith','格里菲斯天文台','Day 8｜日落＋夜景'],['sign','好萊塢標誌','Day 7｜Lake Hollywood Park'],['smpier','聖塔莫尼卡碼頭','Day 9｜日落 17:25'],['sixth','第六街高架橋','Day 10｜下午'],['rodeo','Rodeo Drive 棕櫚樹','Day 8｜中午'],['twinpeaks','雙子峰','Day 13｜早上']];
+document.getElementById('gal').innerHTML = G.map(([k,t,d]) => `<figure><img loading="lazy" decoding="async" src="img/${k}.jpg" alt="${t}"><figcaption><b>${t}</b>${d}</figcaption></figure>`).join('');
+
+// checklist
+const C1=['星宇機票 JX12／JX11','ESTA 核准（至少提前 72 小時）','勇士 vs 湖人門票（1/21）','惡魔島船票（官網 Alcatraz City Cruises）','House of Prime Rib 訂位（1/20）','電腦歷史博物館門票（1/22）','Grant Plaza 5 晚、Creekside Inn 1 晚、Burbank 6 晚','租車 1/23–1/30（SFO 取還）＋全險','環球影城門票','蓋蒂中心入場時段預約','旅遊保險'];
+const C2=['護照','台灣駕照＋國際駕照','主駕駛名下信用卡','美國 eSIM／網卡','防風防水外套、薄羽絨、折傘','好走的鞋','手機三腳架＋藍牙遙控器','行動電源（球賽當天手機票要用）'];
+let saved={};try{saved=JSON.parse(localStorage.getItem('ca-trip-check')||'{}')}catch(e){}
+const mk=(arr,p)=>arr.map((t,i)=>`<li><label><input type="checkbox" id="${p}${i}" ${saved[p+i]?'checked':''}><span>${esc(t)}</span></label></li>`).join('');
+document.getElementById('c1').innerHTML=mk(C1,'a');document.getElementById('c2').innerHTML=mk(C2,'b');
+document.getElementById('check').addEventListener('change',e=>{if(e.target.type!=='checkbox')return;saved[e.target.id]=e.target.checked;try{localStorage.setItem('ca-trip-check',JSON.stringify(saved))}catch(err){}});
+
+document.getElementById('credits').innerHTML = '<b>照片來源</b>（Wikimedia Commons，已裁切）：' + Object.entries(CREDITS).map(([k,v])=>`${esc(k)}：${esc(v)}`).join('；') + '<br>航班、票價、門票與營業時間為 2026/12/15 查詢，出發前請再確認。';
+
+// mini map
+const svg=document.getElementById('ms');
+const X=lon=>(lon+124.6)*18.2, Y=lat=>(42.2-lat)*23.6;
+const CA=[[-124.2,42],[-120,42],[-120,39],[-114.63,35],[-114.6,34.3],[-114.4,34.1],[-114.7,32.72],[-117.12,32.53],[-117.3,33.1],[-117.9,33.6],[-118.4,33.75],[-118.5,34.02],[-118.8,34.02],[-119.2,34.15],[-119.7,34.4],[-120.5,34.45],[-120.62,34.9],[-120.65,35.3],[-121,35.62],[-121.4,35.95],[-121.9,36.3],[-121.95,36.6],[-121.8,36.85],[-122,37],[-122.4,37.2],[-122.5,37.8],[-123,38],[-123.7,38.9],[-123.8,39.8],[-124.35,40.4],[-124.1,41],[-124.2,42]];
+const pts=a=>a.map(([x,y])=>`${X(x).toFixed(1)},${Y(y).toFixed(1)}`).join(' ');
+const fullRoute=['SF','MON','BIX','CAM','SB','MAL','BUR'].map(k=>P[k]);
+const back=['BUR','I5a','I5b','I5c','I5d','SF'].map(k=>P[k]);
+const labels=[['SF','舊金山',-34,-4],['CAM','Cambria',5,3],['SB','Santa Barbara',-30,12],['BUR','洛杉磯',6,-4],['MON','Monterey',5,2]];
+svg.innerHTML=`<polygon class="state" points="${pts(CA)}"/><polyline class="rt" points="${pts(fullRoute)}"/><polyline class="rt" points="${pts(back)}"/><polyline class="rt on" id="seg" points=""/>`+
+ labels.map(([k,t,dx,dy])=>`<circle class="pt" cx="${X(P[k][0])}" cy="${Y(P[k][1])}" r="2.6"/><text class="ptl" x="${X(P[k][0])+dx}" y="${Y(P[k][1])+dy}">${t}</text>`).join('')+
+ `<circle class="me" id="me" r="5"/>`;
+const me=document.getElementById('me'),seg=document.getElementById('seg'),ml=document.getElementById('ml');
+const along=(path,t)=>{const p=path.map(k=>P[k]);if(p.length<2)return p[0];const L=[];let tot=0;for(let i=1;i<p.length;i++){const d=Math.hypot(p[i][0]-p[i-1][0],p[i][1]-p[i-1][1]);L.push(d);tot+=d}let r=t*tot;for(let i=0;i<L.length;i++){if(r<=L[i]||i===L.length-1){const f=L[i]?Math.min(1,r/L[i]):0;return[p[i][0]+(p[i+1][0]-p[i][0])*f,p[i][1]+(p[i+1][1]-p[i][1])*f]}r-=L[i]}};
+const navLinks=[...document.querySelectorAll('#nav a[data-n]')];
+const navBox=document.getElementById('nav');
+const secs=[...document.querySelectorAll('.day')];
+let tops=[];const measure=()=>{tops=secs.map(s=>{const r=s.getBoundingClientRect();return [r.top+scrollY,r.height]})};
+let cur=-1,lastLab='';
+function update(){
+  const mid=scrollY+innerHeight*0.45;let n=0,t=0;
+  for(let i=0;i<tops.length;i++){if(tops[i][0]<=mid){n=i+1;t=Math.max(0,Math.min(1,(mid-tops[i][0])/Math.max(1,tops[i][1])))}}
+  let pos;
+  if(!n){pos=P.SF}else{pos=along(LOC[n].p,t)}
+  me.setAttribute('cx',X(pos[0]).toFixed(1));me.setAttribute('cy',Y(pos[1]).toFixed(1));
+  if(n!==cur){cur=n;
+    const L=n?LOC[n]:null;
+    seg.setAttribute('points',L&&L.p.length>1?pts(L.p.map(k=>P[k])):'');
+    const lab=n?`${esc(L.n)}<small>Day ${n}・${esc(DAYS[n-1].date)}</small>`:'舊金山<small>行程總覽</small>';
+    if(lab!==lastLab){ml.innerHTML=lab;lastLab=lab}
+    navLinks.forEach(a=>a.classList.toggle('on',+a.dataset.n===n));
+    const a=navLinks.find(a=>+a.dataset.n===n);
+    if(a)navBox.scrollTo({left:a.offsetLeft-navBox.clientWidth/2+a.clientWidth/2});
+  }
+}
+measure();
+let raf=0;addEventListener('scroll',()=>{if(!raf)raf=requestAnimationFrame(()=>{raf=0;update()})},{passive:true});
+let rt;addEventListener('resize',()=>{clearTimeout(rt);rt=setTimeout(()=>{measure();update()},150)});
+addEventListener('load',()=>{measure();update()});
+new ResizeObserver(()=>{clearTimeout(rt);rt=setTimeout(()=>{measure();update()},150)}).observe(document.getElementById('days'));
+update();
+document.getElementById('mt').addEventListener('click',e=>{const m=document.getElementById('mini');m.classList.toggle('min');e.currentTarget.textContent=m.classList.contains('min')?'+':'–'});
+}
+</script>
+</body>
+</html>
